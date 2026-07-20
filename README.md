@@ -73,3 +73,9 @@ bun run preview
 ```
 
 Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+
+
+## How to deploy 
+- npm run build
+- gcloud run deploy mae-zero-defaut-website --source . --region europe-west1 --allow-unauthenticated
+- firebase deploy --only hosting  
