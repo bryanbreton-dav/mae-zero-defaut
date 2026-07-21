@@ -2,7 +2,7 @@
 export default defineEventHandler(async (event) => {
   const body = await readBody(event)
   const config = useRuntimeConfig()
-
+  
   // 1. Validation de sécurité des champs
   if (!body.name || !body.email || !body.message || !body.phone) {
     throw createError({
@@ -33,11 +33,11 @@ export default defineEventHandler(async (event) => {
       body: {
         sender: { 
           name: "Site Web Maë Zéro Défaut", 
-          email: "contact@la-maison-du-port.fr" // Remplace par une adresse validée comme expéditeur sur ton Brevo (ex: liée à ton domaine)
+          email: "contact@mae-zero-defaut.fr" // Remplace par une adresse validée comme expéditeur sur ton Brevo (ex: liée à ton domaine)
         },
         to: [
           { 
-            email: "pro.bryanbreton@gmail.com", // L'adresse où TU veux recevoir le mail du client
+            email: "maezerodefaut@gmail.com", // L'adresse où TU veux recevoir le mail du client
             name: "Maë Zéro Défaut" 
           }
         ],
@@ -57,6 +57,7 @@ export default defineEventHandler(async (event) => {
     return { success: true }
   } catch (error: any) {
     console.error("Erreur Brevo API :", error.data || error)
+    console.log("Ma clé API Brevo commence par :", config.brevoApiKey?.substring(0, 15))
     throw createError({
       statusCode: 500,
       statusMessage: "Impossible d'envoyer l'email pour le moment.",

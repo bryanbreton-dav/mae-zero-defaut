@@ -2,17 +2,28 @@
 export default defineNuxtConfig({
   compatibilityDate: '2025-07-15',
   devtools: { enabled: true },
-  modules: ['@nuxtjs/tailwindcss'],
+  modules: ['@nuxtjs/tailwindcss', '@nuxtjs/sitemap'],
   nitro: {
     preset: 'node_server' // Indique à Nitro de préparer les fichiers pour l'écosystème Firebase/Google Cloud
   },
+  site: {
+    url: 'https://mae-zero-defaut.fr',
+  },
+  sitemap: {
+    autoLastmod: true,
+  },
   runtimeConfig: {
-    // Les clés ici ne sont accessibles que côté serveur (sécurisé)
-    brevoApiKey: import.meta.env.BREVO_API_KEY || 'METS_TA_CLE_API_BREVO_ICI'
+    // Nuxt va lire directement process.env.BREVO_API_KEY en production
+    brevoApiKey: process.env.BREVO_API_KEY || 'PUT_IT_BACK_HERE'
   },
   app: {
     head: {
+      title: 'Maë Zéro Défaut',
       link: [
+        // 1. Ton logo pour la Favicon de l'onglet du navigateur
+        { rel: 'icon', type: 'image/jpeg', href: '/logo.jpeg' },
+        
+        // 2. Animate.css pour tes animations
         { rel: 'stylesheet', href: 'https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css' }
       ]
     }

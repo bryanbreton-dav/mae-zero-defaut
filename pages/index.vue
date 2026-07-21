@@ -326,7 +326,24 @@ onMounted(() => {
   })
 })
 
-useHead({ title: 'Maë Zéro Défaut | Artisan Propreté à Laval' })
+useSeoMeta({
+  // Titre qui apparaît dans les onglets et les recherches Google (Max 60 caractères)
+  title: 'Maë Zéro Défaut | Nettoyage & Entretien Professionnel à Laval',
+  
+  // Description qui apparaît sous le titre dans Google (Max 155 caractères)
+  description: 'Artisan propreté à Laval et en Mayenne (53). Nettoyage de vitres, fin de chantier, locaux pro et remise en état. 50% de crédit d’impôt. Devis gratuit sous 48h !',
+  
+  // Balises OpenGraph (Aperçus quand tu partages le lien sur WhatsApp, Facebook, iMessage)
+  ogTitle: 'Maë Zéro Défaut - Artisan Propreté à Laval',
+  ogDescription: 'Services de nettoyage sur-mesure pour particuliers et professionnels en Mayenne. Bénéficiez de 50% de crédit d’impôt.',
+  ogImage: '/logo.jpeg', // L'image qui s'affiche lors du partage
+  ogUrl: 'https://mae-zero-defaut.fr', // Remplace par ton domaine officiel
+  ogType: 'website',
+  ogLocale: 'fr_FR',
+  
+  // Mots-clés principaux pour guider Google
+  keywords: 'nettoyage laval, entreprise de nettoyage mayenne, nettoyage vitres laval, fin de chantier laval, credit impot nettoyage',
+})
 </script>
 
 <style scoped>
