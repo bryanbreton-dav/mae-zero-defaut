@@ -14,7 +14,7 @@ export default defineNuxtConfig({
   },
   runtimeConfig: {
     // Nuxt va lire directement process.env.BREVO_API_KEY en production
-    brevoApiKey: process.env.BREVO_API_KEY || 'PUT_IT_BACK_HERE'
+    brevoApiKey: process.env.BREVO_API_KEY || ''
   },
   app: {
     head: {

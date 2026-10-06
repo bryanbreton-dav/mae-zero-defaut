@@ -1,6 +1,7 @@
 <template>
   <div class="bg-[#F8FAFC] text-slate-800 font-sans min-h-screen flex flex-col justify-between overflow-x-hidden pt-[76px] md:pt-[88px]">
     
+    <!-- NAVIGATION -->
     <nav class="fixed top-0 left-0 right-0 bg-white/95 backdrop-blur-md border-b border-slate-100 shadow-sm z-50">
       <div class="max-w-7xl mx-auto px-4 py-3 md:py-4 flex flex-wrap items-center justify-between gap-4">
         <div class="flex items-center gap-3">
@@ -23,23 +24,28 @@
     </nav>
 
     <div>
+      <!-- HEADER -->
       <header class="bg-white border-b border-slate-100 py-12 px-6">
         <div class="max-w-6xl mx-auto text-center lg:text-left animate__animated animate__fadeIn">
           <div class="inline-flex gap-2 bg-blue-50 text-[#003B93] text-[10px] font-black px-4 py-2 rounded-full uppercase tracking-widest mb-4">
             ✨ Laval & ses alentours
           </div>
           <h1 class="text-4xl md:text-6xl font-black text-[#001A4E] leading-[1.1] tracking-tight">
-            Votre Expert Propreté
+            Spécialiste du nettoyage de vitres à Laval
           </h1>
           <div class="h-1 w-20 bg-[#003B93] my-6 mx-auto lg:mx-0"></div>
-          <p class="text-slate-500 text-lg md:text-xl font-semibold max-w-2xl leading-relaxed">
-            Un service artisanal de nettoyage, fiable, soigné et à l’écoute de vos besoins.
+          <p class="text-slate-600 text-lg md:text-xl font-bold max-w-3xl leading-relaxed mb-3">
+            Et bien plus que vos vitres : confiez-nous aussi l’entretien de votre maison ou de vos locaux professionnels.
+          </p>
+          <p class="text-slate-500 text-base md:text-lg font-semibold max-w-3xl leading-relaxed">
+            Vitres, vitrines, baies vitrées, vérandas… Maë Zéro Défaut intervient à Laval et aux alentours pour des prestations ponctuelles ou régulières, adaptées à vos besoins.
           </p>
         </div>
       </header>
 
       <main class="max-w-7xl mx-auto px-4 py-16">
         
+        <!-- BONJOUR MOI C'EST MAE (CONSERVÉ À L'IDENTIQUE) -->
         <section class="reveal max-w-6xl mx-auto mb-24">
           <div class="bg-white rounded-[3rem] shadow-sm border border-slate-100 overflow-hidden grid grid-cols-1 lg:grid-cols-2 items-center gap-12 p-8 md:p-12">
             
@@ -84,6 +90,7 @@
           </div>
         </section>
 
+        <!-- BANDEAU CRÉDIT D'IMPÔT -->
         <section class="reveal bg-gradient-to-r from-[#003B93] to-[#001A4E] text-white p-8 md:p-12 rounded-[2.5rem] shadow-xl mb-24 text-center relative overflow-hidden">
           <span class="bg-[#00A3E0] text-white text-[10px] font-black px-4 py-2 rounded-full uppercase tracking-widest shadow-md inline-block mb-4">
             🔥 Avantage Fiscal Particuliers
@@ -92,11 +99,11 @@
             Bénéficiez de 50 % de crédit d’impôt
           </h2>
           <p class="text-slate-200 text-lg md:text-xl mt-4 font-bold tracking-wide">
-            sur les prestations éligibles
+            sur les prestations éligibles (services à la personne)
           </p>
-          <p class="text-[11px] text-slate-400 mt-6 italic">* selon la législation en vigueur</p>
         </section>
 
+        <!-- PRESTATIONS -->
         <div class="reveal text-center mb-12">
           <h2 class="text-3xl font-black text-[#001A4E] inline-block border-b-4 border-[#003B93] pb-3 px-4 uppercase tracking-tighter">
             Mes Prestations
@@ -123,20 +130,19 @@
           </div>
         </section>
 
+        <!-- BANDEAU BAS DE PAGE : DEMANDE SPÉCIFIQUE -->
         <section class="reveal bg-blue-50 border-2 border-dashed border-[#003B93] rounded-[2.5rem] p-8 md:p-10 max-w-4xl mx-auto mb-24 text-center">
           <div class="text-3xl mb-3">🛠️</div>
-          <h4 class="text-2xl font-black text-[#001A4E]">Une demande particulière ? Parlons-en !</h4>
-          <p class="text-slate-600 font-medium mt-3 max-w-2xl mx-auto leading-relaxed">
-            Vous ne trouvez pas exactement la prestation que vous recherchez ? Aucun problème. Chaque besoin est différent, c’est pourquoi je prends le temps d’échanger avec vous afin de comprendre vos attentes et de vous proposer une solution adaptée.
-          </p>
-          <p class="text-[#003B93] font-bold italic mt-4">
-            Que votre demande soit ponctuelle ou plus spécifique, n’hésitez pas à me contacter : je serai ravi d’en discuter avec vous. Le plus simple reste encore d’en parler. 😉
+          <h4 class="text-2xl font-black text-[#001A4E]">Besoin d’une prestation spécifique ?</h4>
+          <p class="text-slate-600 font-medium mt-3 max-w-2xl mx-auto leading-relaxed text-base md:text-lg">
+            Chaque besoin est différent. Parlez-nous de votre projet : nous étudions votre demande afin de vous proposer une solution adaptée lorsqu’elle entre dans notre domaine d’intervention.
           </p>
           <a href="#contact" class="inline-block bg-[#003B93] hover:bg-[#001A4E] text-white font-black text-xs tracking-wider px-6 py-3.5 rounded-2xl mt-6 transition shadow-md">
             CONTACTER MAE
           </a>
         </section>
 
+        <!-- EN IMAGES (MARQUEE) -->
         <section class="reveal mb-24 max-w-6xl mx-auto">
           <div class="text-center mb-6">
             <span class="text-[10px] uppercase font-black tracking-[0.2em] text-[#00A3E0]">En images</span>
@@ -150,6 +156,7 @@
           </div>
         </section>
 
+        <!-- FORMULAIRE DE CONTACT -->
         <section id="contact" class="reveal bg-white rounded-[3rem] shadow-xl border border-slate-50 max-w-5xl mx-auto overflow-hidden grid grid-cols-1 md:grid-cols-5 mb-12 scroll-mt-24">
           
           <div class="p-8 md:p-12 md:col-span-3 space-y-5">
@@ -189,10 +196,10 @@
 
               <div class="space-y-1">
                 <select v-model="form.service" class="w-full px-4 py-3 rounded-2xl border border-slate-100 bg-slate-50 focus:bg-white focus:outline-none focus:border-[#003B93] text-sm transition-all cursor-pointer">
-                  <option value="vitres">Nettoyage de vitres et vitreries</option>
-                  <option value="travaux">Nettoyage après travaux et fin de chantier</option>
-                  <option value="location">Remise en état & nettoyage complet</option>
-                  <option value="bureaux">Entretien régulier des bureaux & locaux</option>
+                  <option value="vitres">Nettoyage de vitres & vitreries</option>
+                  <option value="travaux">Nettoyage après travaux</option>
+                  <option value="entretien">Entretien des maisons et des bureaux</option>
+                  <option value="sepultures">Nettoyage de sépultures</option>
                   <option value="autre">Une demande particulière / Sur-mesure</option>
                 </select>
               </div>
@@ -231,6 +238,7 @@
       </main>
     </div>
 
+    <!-- FOOTER -->
     <footer class="bg-[#001A4E] text-white py-12 border-t border-slate-900 text-center md:text-left">
       <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-8 items-center justify-between">
         <div>
@@ -253,41 +261,43 @@ import { ref, reactive, onMounted } from 'vue'
 
 const services = [
   {
-    title: 'Nettoyage de vitres et vitreries',
-    badge: 'Pro & Particuliers',
-    // C'est ici qu'il mettra sa photo dédiée aux vitres, exemple : '/vitres-mae.jpeg'
+    title: '1. Nettoyage de vitres & vitreries',
+    badge: 'Notre Spécialité',
     image: '/vitres-mae.png',
-    description: 'Parce que des vitres propres font toute la différence, j’interviens pour le nettoyage de vos fenêtres, baies vitrées, vérandas, verrières, vitrines de magasins et locaux professionnels. Que ce soit en intérieur ou en extérieur, chaque intervention est réalisée avec soin pour vous offrir un résultat impeccable.',
-    punchline: 'Et promis, vous regarderez le paysage… pas les traces !'
+    description: `Fenêtres, baies vitrées, Velux, vérandas, verrières, vitrines de commerces et autres surfaces vitrées. Pour les particuliers et les professionnels, en intervention ponctuelle ou régulière.
+
+Pour les particuliers, le nettoyage de vitres réalisé à domicile peut ouvrir droit au crédit d’impôt de 50 %, sous réserve des conditions applicables aux services à la personne.`,
+    punchline: 'Des vitres nettes, pour profiter de la vue sans filtre.'
   },
   {
-    title: 'Nettoyage après travaux et fin de chantier',
-    badge: 'Chantiers',
-    image: 'https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=800&q=80',
-    description: 'Après des travaux ou une rénovation, il reste souvent beaucoup de poussière et de résidus. J’interviens pour remettre les lieux en état en éliminant les poussières fines, les traces, les résidus et les salissures, afin de vous rendre un espace propre, sain et prêt à être utilisé.',
-    punchline: 'À vous de profiter du résultat… sans passer par la case ménage !'
+    title: '2. Nettoyage après travaux',
+    badge: 'Remise en État',
+    image: '/mae-nettoyage-apres-travaux.png', // Photo personnalisée transmise
+    description: 'Après des travaux ou une rénovation, nous nettoyons les sols et les surfaces pour remettre votre logement ou vos locaux en état. Nous intervenons également après un déménagement, une location ou un sinistre, hors contamination biologique.',
+    punchline: 'Les travaux sont finis, la poussière aussi.'
   },
   {
-    title: 'Remise en état & nettoyage complet',
-    badge: 'Logements & Pro',
-    image: 'https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=800&q=80',
-    description: 'Que ce soit avant une vente, une location, après un déménagement, entre deux locations saisonnières (Airbnb, gîtes…) ou simplement pour redonner une seconde vie à vos espaces, j’interviens pour réaliser un nettoyage complet et soigné. Maison, appartement, garage, parking ou local professionnel : chaque prestation est adaptée à vos besoins afin de vous rendre des lieux propres, accueillants et prêts à être utilisés.',
-    punchline: 'Parce qu’un bon nettoyage, ça ne s’explique pas… ça se voit.'
-  },
-  {
-    title: 'Entretien régulier des bureaux & locaux',
-    badge: 'Entreprises',
+    title: '3. Entretien des maisons et des bureaux',
+    badge: 'Pro & Particuliers',
     image: 'https://plus.unsplash.com/premium_photo-1683141112334-d7d404f6e716?auto=format&fit=crop&w=800&q=80',
-    description: 'Un environnement propre, c’est un environnement où l’on se sent bien. J’assure l’entretien régulier ou ponctuel de vos bureaux, locaux professionnels, commerces, halls d’immeubles, parties communes de copropriétés, cabinets, open spaces et salles de réunion, en m’adaptant à votre activité et à vos besoins afin de vous garantir des espaces toujours propres, agréables et bien entretenus.',
-    punchline: 'Parce qu’on travaille toujours mieux dans un environnement propre.'
+    description: `Entretien ponctuel ou régulier de maisons, appartements, bureaux et locaux professionnels : sols, poussière, sanitaires, cuisine et entretien général.
+
+Pour les particuliers, les prestations d’entretien réalisées à domicile peuvent ouvrir droit au crédit d’impôt de 50 %, sous réserve des conditions applicables aux services à la personne.`,
+    punchline: 'On s’occupe de la poussière, vous gardez votre temps libre.'
+  },
+  {
+    title: '4. Nettoyage de sépultures',
+    badge: 'Respect & Délicatesse',
+    image: '/entretien-de-sepulture.jpg', // Photo professionnelle libre de droits
+    description: 'Nous prenons soin des sépultures avec respect et délicatesse : nettoyage du monument et des plaques, retrait des fleurs fanées et entretien ponctuel ou régulier, selon vos besoins. Intervention à Laval et aux alentours.',
+    punchline: '' // Aucune phrase humoristique pour cette prestation
   }
 ]
 
-// Photos d'attente cohérentes pour le bandeau d'actualité défilant
 const marqueeImages = [
-  'https://images.unsplash.com/photo-1628177142898-93e36e4e3a50?auto=format&fit=crop&w=500&q=80', // Karcher / Eau
-  'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=500&q=80', // Sol propre
-  'https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?auto=format&fit=crop&w=500&q=80', // Vitres raclette
+  'https://images.unsplash.com/photo-1628177142898-93e36e4e3a50?auto=format&fit=crop&w=500&q=80',
+  'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=500&q=80',
+  'https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?auto=format&fit=crop&w=500&q=80',
 ]
 
 const loading = ref(false)
@@ -296,13 +306,11 @@ const form = reactive({ clientType: 'particulier', name: '', phone: '', email: '
 const handleSubmit = async () => {
   loading.value = true
   try {
-    // Envoi des données à ta route API Nuxt
     await $fetch('/api/contact', {
       method: 'POST',
       body: form
     })
     alert('✓ Message envoyé ! Je vous recontacte très vite.')
-    // Réinitialisation du formulaire
     Object.assign(form, { clientType: 'particulier', name: '', phone: '', email: '', service: 'vitres', message: '' })
   } catch (err) {
     alert('Une erreur est survenue, merci de me contacter par téléphone.')
@@ -327,22 +335,15 @@ onMounted(() => {
 })
 
 useSeoMeta({
-  // Titre qui apparaît dans les onglets et les recherches Google (Max 60 caractères)
-  title: 'Maë Zéro Défaut | Nettoyage & Entretien Professionnel à Laval',
-  
-  // Description qui apparaît sous le titre dans Google (Max 155 caractères)
-  description: 'Artisan propreté à Laval et en Mayenne (53). Nettoyage de vitres, fin de chantier, locaux pro et remise en état. 50% de crédit d’impôt. Devis gratuit sous 48h !',
-  
-  // Balises OpenGraph (Aperçus quand tu partages le lien sur WhatsApp, Facebook, iMessage)
-  ogTitle: 'Maë Zéro Défaut - Artisan Propreté à Laval',
-  ogDescription: 'Services de nettoyage sur-mesure pour particuliers et professionnels en Mayenne. Bénéficiez de 50% de crédit d’impôt.',
-  ogImage: '/logo.jpeg', // L'image qui s'affiche lors du partage
-  ogUrl: 'https://mae-zero-defaut.fr', // Remplace par ton domaine officiel
+  title: 'Maë Zéro Défaut | Spécialiste du Nettoyage de Vitres & Entretien à Laval',
+  description: 'Artisan propreté à Laval (53). Nettoyage de vitres, fin de chantier, entretien de maisons/bureaux et sépultures. 50% crédit d’impôt. Devis gratuit sous 48h !',
+  ogTitle: 'Maë Zéro Défaut - Spécialiste du Nettoyage de Vitres à Laval',
+  ogDescription: 'Nettoyage de vitres, entretien de maisons, bureaux et sépultures à Laval et ses alentours. Bénéficiez de 50% de crédit d’impôt.',
+  ogImage: '/logo.jpeg',
+  ogUrl: 'https://mae-zero-defaut.fr',
   ogType: 'website',
   ogLocale: 'fr_FR',
-  
-  // Mots-clés principaux pour guider Google
-  keywords: 'nettoyage laval, entreprise de nettoyage mayenne, nettoyage vitres laval, fin de chantier laval, credit impot nettoyage',
+  keywords: 'nettoyage vitres laval, entreprise nettoyage laval, entretien bureaux laval, nettoyage sepultures laval, credit impot nettoyage laval',
 })
 </script>
 
@@ -350,7 +351,6 @@ useSeoMeta({
 .reveal { --animate-duration: 0.7s; }
 html { scroll-behavior: smooth; }
 
-/* Styles spécifiques pour le bandeau d'actualité défilant (Marquee) */
 @keyframes marquee {
   0% { transform: translateX(0%); }
   100% { transform: translateX(-50%); }
